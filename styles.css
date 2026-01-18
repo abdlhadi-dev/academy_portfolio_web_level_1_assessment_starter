@@ -10,16 +10,205 @@
     line-height: 1.6;
   }
 
-  /* Add your header styles here */
+nav{
+            background      : black;
+                  color     :white ;
+                display     : flex;  
+           justify-content  : space-between;    
+           padding:20px;
+           
+}
 
-  /* Add your hero section styles here */
+.title{
+         font-size     : 20px;
+         font-weight   :  bold;
+}
 
-  /* Add your about section styles here */
 
-  /* Add your projects section styles here */
+ul li{
+           list-style-type     : none;
+              padding-right    : 10px;
+              font-size        : 14px;
 
-  /* Add your contact form styles here */
+}
 
-  /* Add your footer styles here */
+ nav .list ul{
+               display     : flex;
+}
 
-  /* Add your responsive design styles here */
+section{
+                      text-align     :center ;   
+
+}
+
+.section-1{
+                    background     :rgb(252, 164, 1) ;
+                       margin      :30px 15px ;
+                    color          : white;
+                    height         : 150px;
+
+
+}
+
+.text1{
+            font-size     : 20px;
+           font-weight    : bold; 
+           padding-top    : 30px;
+}
+
+.text2{
+            font-size      : 13px;
+}
+
+.text3 {
+             background     :white ;
+             color          :orange ;
+            font-weight     :  400; 
+            border-radius   : 8px;
+              width         :120px ;
+               height       : 30px; 
+                display     : flex;
+          justify-content   :center ; 
+          align-items       :center ;  
+                  margin    : 10px auto; 
+                 }  
+                 
+                      
+
+.about{
+               font-weight      :bold ;
+               font-size        :20px ;
+}
+
+.about-info{
+                 font-size     :12px ;
+             margin-bottom     : 60px;    
+}
+
+.container{
+              display      :flex ;
+          justify-content  : center; 
+          align-items      : center;
+}
+
+.container p{
+                font-size      :12px ;
+}
+
+.my-project{
+                   font-size    : 20px;
+                   font-weight  : bold;
+}
+
+.project-1{
+                    background        :rgb(235, 235, 235);
+                  margin-right        : 10px;       
+                        padding       :10px 15px 30px 15px ;   
+                    border-radius     : 5px;              
+}
+
+.project-2{
+            background        :rgb(235, 235, 235);
+          margin-right        : 10px;       
+                padding       :10px 15px 30px 15px ;   
+            border-radius     : 5px;              
+
+}
+
+.project-3{
+          background        :rgb(235, 235, 235);
+        margin-right        : 10px;       
+              padding       :10px 15px 30px 15px ;   
+          border-radius     : 5px;              
+
+      
+}
+
+.section-4{
+                background  : rgb(250, 248, 248);
+                margin      :20px 30px 30px 30px;          
+
+}
+
+.info{
+           padding-top      : 20px;
+           padding-bottom   : 30px;
+           font-size        : 25px;
+           font-weight      : bolder ;
+
+
+}
+
+.circle{
+             background     : rgb(203, 201, 201);
+             height         : 70px;
+             width          : 70px;
+          border-radius     :50% ;   
+          display           : flex;
+          justify-content   : center;
+          align-items       : center;
+          margin            :  10px auto;
+          font-size         :8px ;
+               color        :rgb(141, 140, 140) ;
+               
+}
+
+.advice, .name{
+              font-size      : 12px;
+}
+
+.name{
+           padding-bottom   :30px;
+}
+
+
+.section-5{
+
+       margin-bottom: 60px;
+
+}
+.contact{
+             font-size     :20px;
+             font-weight   :bold;
+         margin-bottom     :10px;
+                        
+}
+
+ input{
+          width  :50%;
+          height :30px;
+          margin-bottom: 10px;
+          padding   :5px;     
+          font-size      :12px; 
+
+        }
+                                    
+ .user-message input{
+                             height: 100px;
+                             padding-top:5px
+
+ }
+
+ .button input{
+
+           background: orange;
+
+           color: white;
+           border: none;
+           border-radius: 5px;
+           
+
+ }
+ 
+.copyright{
+               background: black;
+               color: white;
+               text-align: center;
+               padding: 10px;
+               border-radius: 2px;
+               font-size: 12px;
+
+}
+                
+
+
